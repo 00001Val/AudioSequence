@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Audio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; color: #eef2ff;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      background: radial-gradient(ellipse at 50% 0%, #1c2942 0%, #0b1120 48%, #070a11 100%);
+    }
+    main {
+      width: min(100%, 520px); padding: 34px 28px; text-align: center;
+      background: rgba(15, 23, 42, .88); border: 1px solid #293650;
+      border-radius: 22px; box-shadow: 0 24px 80px #0008;
+    }
+    .symbol {
+      width: 76px; height: 76px; margin: 0 auto 22px; display: grid;
+      place-items: center; border-radius: 50%; color: #b9d5ff;
+      background: #1b2b48; font-size: 32px;
+    }
+    h1 { margin: 0 0 9px; font-size: clamp(25px, 6vw, 34px); }
+    p { margin: 0 0 26px; color: #aab8cf; }
+    audio { width: 100%; }
+    .note { margin-top: 20px; font-size: 12px; color: #8292ad; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="symbol" aria-hidden="true">♫</div>
+    <h1>Audio</h1>
+    <p>Drücke auf Play, um die Aufnahme anzuhören.</p>
+    <audio controls preload="metadata">
+      <source src="audio.wav" type="audio/wav">
+      Dein Browser unterstützt die Audiowiedergabe leider nicht.
+    </audio>
+    <div class="note">Die Wiedergabe startet erst, wenn du auf Play tippst.</div>
+  </main>
+</body>
+</html>
